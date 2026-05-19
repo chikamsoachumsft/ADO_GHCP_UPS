@@ -30,7 +30,7 @@ Feature (System Requirement)    ← Input (created by Systems Engineer)
   - `Feature` — system-level requirements (input to you)
   - `User Story` — dev and test stories (your output)
 - **Area Paths:** `UPSGlobalReqs\[Team]`
-  - Available: Tracking Platform, Mobile Engineering, Notifications, Routing & Optimization, Hub Systems, Data & Analytics, Integration Platform, Security & Compliance, Customer Portal, Enterprise Solutions
+  - Available: Tracking Platform, Mobile Engineering, Notifications, Routing and Optimization, Hub Systems, Data and Analytics, Integration Platform, Security and Compliance, Customer Portal, Enterprise Solutions
 - **Iteration Path:** `UPSGlobalReqs\Iteration 1` (default)
 
 ## Your Core Job: Feature → User Stories

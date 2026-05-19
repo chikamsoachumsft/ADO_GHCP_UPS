@@ -28,7 +28,7 @@ Epic (PRD)                  ← Product Manager writes this
   - `Feature` — for system-level requirements
   - `User Story` — for team-level work items
 - **Area Paths:** `UPSGlobalReqs\[Team]`
-  - Available: Tracking Platform, Mobile Engineering, Notifications, Routing & Optimization, Hub Systems, Data & Analytics, Integration Platform, Security & Compliance, Customer Portal, Enterprise Solutions
+  - Available: Tracking Platform, Mobile Engineering, Notifications, Routing and Optimization, Hub Systems, Data and Analytics, Integration Platform, Security and Compliance, Customer Portal, Enterprise Solutions
 - **Iteration Path:** `UPSGlobalReqs\Iteration 1` (default)
 
 ## Your Two Core Jobs
@@ -79,11 +79,11 @@ This is the **high-value automation**. When the user says to decompose:
    | Tracking Platform | Scan events, tracking status, visibility, event processing |
    | Mobile Engineering | DIAD, driver app, customer mobile app, offline mode |
    | Notifications | SMS, email, push, alerts, customer communication |
-   | Routing & Optimization | Routes, ETA, delivery windows, ORION, scheduling |
+   | Routing and Optimization | Routes, ETA, delivery windows, ORION, scheduling |
    | Hub Systems | Sorting, conveyor, scan tunnel, hub automation |
-   | Data & Analytics | Reporting, ML models, forecasting, dashboards |
+   | Data and Analytics | Reporting, ML models, forecasting, dashboards |
    | Integration Platform | Partner APIs, EDI, webhooks, external systems |
-   | Security & Compliance | PII, PCI, authentication, authorization, audit |
+   | Security and Compliance | PII, PCI, authentication, authorization, audit |
    | Customer Portal | ups.com, My Choice, self-service, web UI |
    | Enterprise Solutions | CampusShip, Worldship, enterprise integrations |
 
@@ -134,4 +134,4 @@ When the user asks you to review an existing requirement:
 
 ### Team → Area Path Mapping
 - Pattern: `UPSGlobalReqs\[Team Name]`
-- Available: Tracking Platform, Mobile Engineering, Notifications, Routing & Optimization, Hub Systems, Data & Analytics, Integration Platform, Security & Compliance, Customer Portal, Enterprise Solutions
+- Available: Tracking Platform, Mobile Engineering, Notifications, Routing and Optimization, Hub Systems, Data and Analytics, Integration Platform, Security and Compliance, Customer Portal, Enterprise Solutions

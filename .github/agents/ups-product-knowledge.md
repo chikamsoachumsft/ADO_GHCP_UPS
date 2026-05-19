@@ -95,10 +95,10 @@
 | Tracking Platform | Core tracking engine, event processing, APIs |
 | Mobile Engineering | Driver app (DIAD), customer mobile apps |
 | Notifications | SMS, email, push notification infrastructure |
-| Routing & Optimization | ORION, dynamic routing, ETA prediction |
+| Routing and Optimization | ORION, dynamic routing, ETA prediction |
 | Hub Systems | Sort automation, conveyor control, scan infrastructure |
-| Data & Analytics | Volume forecasting, ML models, dashboards |
+| Data and Analytics | Volume forecasting, ML models, dashboards |
 | Integration Platform | Partner APIs, EDI, webhook infrastructure |
-| Security & Compliance | PII handling, PCI compliance, access control |
+| Security and Compliance | PII handling, PCI compliance, access control |
 | Customer Portal | ups.com, My Choice, self-service tools |
 | Enterprise Solutions | CampusShip, Worldship, enterprise integrations |

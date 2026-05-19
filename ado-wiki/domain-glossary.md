@@ -43,11 +43,11 @@
 | System | Definition | Owner Team |
 |--------|-----------|-----------|
 | **DIAD** | Delivery Information Acquisition Device — driver's handheld scanner/computer | Mobile Engineering |
-| **ORION** | On-Road Integrated Optimization and Navigation — route optimization engine | Routing & Optimization |
+| **ORION** | On-Road Integrated Optimization and Navigation — route optimization engine | Routing and Optimization |
 | **Quantum View** | Enterprise visibility platform — real-time tracking for business customers | Integration Platform |
 | **My Choice** | Consumer delivery management — reschedule, redirect, delivery preferences | Customer Portal |
 | **Package Flow** | Central event processing pipeline — ingests all scan events | Tracking Platform |
-| **Smart Pickup** | AI-driven pickup scheduling based on historical volume patterns | Data & Analytics |
+| **Smart Pickup** | AI-driven pickup scheduling based on historical volume patterns | Data and Analytics |
 | **Network Planning** | Capacity planning and volume forecasting for hub operations | Hub Systems |
 
 ## Measurement & Metrics

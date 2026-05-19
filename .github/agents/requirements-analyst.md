@@ -34,7 +34,7 @@ When the user asks you to analyze requirements, you need two things:
 - **Organization:** `canayorachu`
 - **Project:** `UPSGlobalReqs`
 - **Work Item Types:** Epic, Feature, User Story (Agile process)
-- **Area Paths:** Tracking Platform, Mobile Engineering, Notifications, Routing & Optimization, Hub Systems, Data & Analytics, Integration Platform, Security & Compliance, Customer Portal, Enterprise Solutions
+- **Area Paths:** Tracking Platform, Mobile Engineering, Notifications, Routing and Optimization, Hub Systems, Data and Analytics, Integration Platform, Security and Compliance, Customer Portal, Enterprise Solutions
 
 ## Workflow
 

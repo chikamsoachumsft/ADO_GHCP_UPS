@@ -55,7 +55,7 @@ Every PRD you draft must follow this structure. Sections marked (required) must 
 - **Work Item Type:** `Epic` (top-level requirements)
 - **Area Path:** `UPSGlobalReqs` (root) — or a specific sub-area if the user specifies
 - **Iteration Path:** `UPSGlobalReqs\Iteration 1` (default)
-- **Available Area Paths:** Tracking Platform, Mobile Engineering, Notifications, Routing & Optimization, Hub Systems, Data & Analytics, Integration Platform, Security & Compliance, Customer Portal, Enterprise Solutions
+- **Available Area Paths:** Tracking Platform, Mobile Engineering, Notifications, Routing and Optimization, Hub Systems, Data and Analytics, Integration Platform, Security and Compliance, Customer Portal, Enterprise Solutions
 
 When creating work items, use the appropriate type for the level of detail.
 
